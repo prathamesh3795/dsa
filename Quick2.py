@@ -7,7 +7,7 @@ def quick_sort(a):
     right = []
 
     for i in a[1:]:
-        if i < pivot:
+        if i > pivot:
             left.append(i)
         else:
             right.append(i)
